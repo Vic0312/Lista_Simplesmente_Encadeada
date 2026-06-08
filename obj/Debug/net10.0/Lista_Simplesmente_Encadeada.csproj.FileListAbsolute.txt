@@ -1,0 +1,15 @@
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\bin\Debug\net10.0\Lista_Simplesmente_Encadeada.exe
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\bin\Debug\net10.0\Lista_Simplesmente_Encadeada.deps.json
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\bin\Debug\net10.0\Lista_Simplesmente_Encadeada.runtimeconfig.json
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\bin\Debug\net10.0\Lista_Simplesmente_Encadeada.dll
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\bin\Debug\net10.0\Lista_Simplesmente_Encadeada.pdb
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\Lista_Simplesmente_Encadeada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\Lista_Simplesmente_Encadeada.AssemblyInfoInputs.cache
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\Lista_Simplesmente_Encadeada.AssemblyInfo.cs
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\Lista_Simplesmente_Encadeada.csproj.CoreCompileInputs.cache
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\Lista_Simplesmente_Encadeada.sourcelink.json
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\Lista_Simplesmente_Encadeada.dll
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\refint\Lista_Simplesmente_Encadeada.dll
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\Lista_Simplesmente_Encadeada.pdb
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\Lista_Simplesmente_Encadeada.genruntimeconfig.cache
+C:\Users\João\Desktop\Lista_Simplesmente_Encadeada\obj\Debug\net10.0\ref\Lista_Simplesmente_Encadeada.dll
